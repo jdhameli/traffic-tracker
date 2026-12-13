@@ -1243,3 +1243,5 @@ timestamp,route_id,direction,origin_id,origin_name,destination_id,destination_na
 2026-12-13T22:30:26.229Z,ROUTE_05,reverse,LOC_05,Location 5,LOC_01,Location 1,40.11,37.7,0,37.7,OK,
 2026-12-13T23:00:29.469Z,ROUTE_05,forward,LOC_01,Location 1,LOC_05,Location 5,38.97,36.58,0,36.58,OK,
 2026-12-13T23:00:29.980Z,ROUTE_05,reverse,LOC_05,Location 5,LOC_01,Location 1,40.11,37.4,0,37.4,OK,
+2026-12-13T23:30:24.576Z,ROUTE_05,forward,LOC_01,Location 1,LOC_05,Location 5,38.97,36.13,0,36.13,OK,
+2026-12-13T23:30:25.091Z,ROUTE_05,reverse,LOC_05,Location 5,LOC_01,Location 1,40.11,37.15,0,37.15,OK,
