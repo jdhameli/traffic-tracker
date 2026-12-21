@@ -1947,3 +1947,5 @@ timestamp,route_id,direction,origin_id,origin_name,destination_id,destination_na
 2026-12-21T07:00:29.563Z,ROUTE_01,reverse,LOC_02,Location 2,LOC_01,Location 1,6.83,9.35,0,9.35,OK,
 2026-12-21T07:30:41.816Z,ROUTE_01,forward,LOC_01,Location 1,LOC_02,Location 2,5.61,6.7,0,6.7,OK,
 2026-12-21T07:30:42.471Z,ROUTE_01,reverse,LOC_02,Location 2,LOC_01,Location 1,6.83,9.27,0,9.27,OK,
+2026-12-21T08:00:30.863Z,ROUTE_01,forward,LOC_01,Location 1,LOC_02,Location 2,5.61,6.7,0,6.7,OK,
+2026-12-21T08:00:31.551Z,ROUTE_01,reverse,LOC_02,Location 2,LOC_01,Location 1,6.83,9.27,0,9.27,OK,
